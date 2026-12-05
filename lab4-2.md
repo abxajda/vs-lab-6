@@ -5,7 +5,7 @@
 | ФИО | Группа | Аудитория |
 | :--- | :---: | ---: |
 | Павлов Станислав Евгеньевич | ИВТ-26-2 | 432 |
-| Иванов Иван Иванович | **отчислен из-за пропусков | 430 |
+| Иванов Иван Иванович | **отчислен из-за пропусков** | 430 |
 
 ```cp
 #include <iostream>
@@ -17,4 +17,4 @@ int main(int argc, char *atgv[]) {
 }
 ```
 
-![Google](https://google.com)
+![Google](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Google_2026_logo.svg/250px-Google_2026_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
