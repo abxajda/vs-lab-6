@@ -17,4 +17,4 @@ int main(int argc, char *atgv[]) {
 }
 ```
 
-![Google](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Google_2026_logo.svg/250px-Google_2026_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+![Google](https://www.google.com/)
